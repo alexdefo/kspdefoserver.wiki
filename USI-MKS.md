@@ -24,7 +24,9 @@ _Строить самодостаточную колонию тяжело. Ка
 # Важная ссылка с примерами всех конвертаций:
 [link](https://docs.google.com/presentation/d/1MF9iXJfcId5jF0TCA_gln0vcCXHmlHQK_Y83DvOLBvE/pub?start=false&loop=true&delayms=3000#slide=id.g197d20f108_0_47)
 
-## Resources Description
+## Resources DescriptionНебольшая серия Ranger предназначена как самый простой способ развертывания базовых модулей. Они жертвуют небольшими размерами с необходимостью развертывания больших материальных наборов. Части также имеют более низкий коэффициент эффективности, чем другие два класса.
+Средняя серия Duna обеспечивает лучшую производительность, основанную на стандартизированных конфигурациях посадочного модуля. Они могут использовать модули Ranger либо как прямую поддержку, либо как энхансеры.
+Серия Tundra, самая крупная из трех, имеет форм-фактор 2,5 и 3,75, который хорошо служит либо как приземленная, либо как орбитальная база.
 
 | Resource          | Mass     | Value  | Description
 |-------------------|----------|-------:|:-----------------
@@ -34,7 +36,9 @@ _Строить самодостаточную колонию тяжело. Ка
 | `Dirt`              | 0.001600 | 0.30   | Miscellaneous junk mined from the ground. Used to grow `Supplies` or `Organics`; or sifted to extract low quantities of all other mineable resources, based on planetary average availability.
 | `EnrichedUranium`   | 0.010970 | 865.00 | Nuclear fuel ready for use. Consumed by reactors to produce `ElectricCharge` and `DepletedFuel` (and very small quantities of `XenonGas`). Centrifuged from raw `Uraninite`, or bred from `DepletedFuel` at a loss.
 | `ExoticMinerals`    | 0.002500 | 160.00 | A raw material that can be mined. A component of `RefinedExotics`.
-| `Fertilizer`        | 0.001000 | 2.00   | Food for plants. Produced from `Gypsum` or `Minerals`. A component of `Supplies` and `Organics`.
+| `Fertilizer`        | 0.001000 | 2.00   | Food for plants. Produced from `Gypsum` or `Minerals`. A component of `Supplies` and `Organics`.Небольшая серия Ranger предназначена как самый простой способ развертывания базовых модулей. Они жертвуют небольшими размерами с необходимостью развертывания больших материальных наборов. Части также имеют более низкий коэффициент эффективности, чем другие два класса.
+Средняя серия Duna обеспечивает лучшую производительность, основанную на стандартизированных конфигурациях посадочного модуля. Они могут использовать модули Ranger либо как прямую поддержку, либо как энхансеры.
+Серия Tundra, самая крупная из трех, имеет форм-фактор 2,5 и 3,75, который хорошо служит либо как приземленная, либо как орбитальная база.
 | `Gypsum`            | 0.005500 | 0.01   | A raw material that can be mined. Crushed to produce `Fertilizer`.
 | `Hydrates`          | 0.001500 | 0.50   | A raw material that can be mined. Processed into `Water`.
 | `Karbonite`         | 0.002500 | 0.32   | A raw material that can be mined. Primarily used in the Karbonite mod to produce fuel. Can also be processed into `Water`.
