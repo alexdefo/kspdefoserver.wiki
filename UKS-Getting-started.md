@@ -37,4 +37,4 @@ Converter - Это относится к функциям любой UKS дет�
 
 
 # Оборот веществ USI-LS 0.32.0 and UKS 0.32.0 (January 2016)
-
+![](https://camo.githubusercontent.com/815cde47f07a8d142a710eb411229bd87ed70f0d/687474703a2f2f692e696d6775722e636f6d2f456a6f7237396e2e706e67)
